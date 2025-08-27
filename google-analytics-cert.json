@@ -1,0 +1,12 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "BadgeClass",
+  "id": "https://madhousebuffet.github.io/openbadge/google-analytics-cert.json",
+  "name": "Google Analytics Certification",
+  "description": "Successfully completed the Google Analytics Certification.",
+  "image": "https://madhousebuffet.github.io/openbadge/google-analytics-cert.png",
+  "criteria": {
+    "narrative": "Completed all requirements for Google Analytics Certification."
+  },
+  "issuer": "https://madhousebuffet.github.io/openbadge/issuer.json"
+}

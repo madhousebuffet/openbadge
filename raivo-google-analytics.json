@@ -1,0 +1,22 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Assertion",
+  "id": "https://madhousebuffet.github.io/openbadge/raivo-google-analytics.json",
+  "recipient": {
+    "type": "email",
+    "hashed": false,
+    "identity": "raivo.reva@gmail.com"
+  },
+  "issuedOn": "2025-08-25T00:00:00Z",
+  "expires": "2026-08-25T00:00:00Z",
+  "badge": "https://madhousebuffet.github.io/openbadge/google-analytics-cert.json",
+  "verification": {
+    "type": "HostedBadge"
+  },
+  "evidence": [
+    {
+      "id": "https://skillshop.credential.net/4163696f-eb9d-4ef8-aa8f-4f55efe512b0#acc.8GFWotJQ",
+      "narrative": "Public verification page for the Google Analytics Certification."
+    }
+  ]
+}

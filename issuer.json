@@ -1,0 +1,8 @@
+{
+  "@context": "https://w3id.org/openbadges/v2",
+  "type": "Issuer",
+  "id": "https://madhousebuffet.github.io/openbadge/issuer.json",
+  "name": "Google",
+  "url": "https://analytics.google.com/",
+  "email": "noreply@google.com"
+}
